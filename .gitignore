@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Large model files (baseline and improved CNN are too big — download separately)
+baseline_model_bestv2.pth
+improved_model_bestv2.pth
+
+# Dataset (large — not included; see data/README.md for download instructions)
+combined_final_dataset/
+final_dataset/
+dataset/
+cropped_dataset/
+combined_dataset/
+hagrid_dataset_512/
+
+# Game save data
+highscore.txt
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Claude
+.claude/
