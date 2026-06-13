@@ -1,8 +1,6 @@
 # Gesture-Controlled Dungeon Crawler
 
-A real-time hand gesture recognition system integrated with a Pygame dungeon crawler game. Control your character using only your webcam — no keyboard or controller needed.
-
-Built as coursework for **CT6057NI — Computer Vision** at Islington College / London Metropolitan University.
+A real-time hand gesture recognition system integrated with a Pygame dungeon crawler game. Control your character using only your webcam, no keyboard or controller needed.
 
 ---
 
